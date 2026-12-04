@@ -4,7 +4,7 @@
 
 ## 使用者注意
 
-使用 Calcit 和 `@calcit/procs` 0.53.0，以及配套的 Respo 0.20.5 和 Respo UI 0.16.11。更新后重新安装依赖并构建；Respo 更新可能导致样式差异。
+使用 Calcit 和 `@calcit/procs` 0.58.2，以及配套的 Respo 0.20.7 和 Respo UI 0.16.12。更新后重新安装依赖并构建；Respo 更新可能导致样式差异。
 
 ```bash
 corepack enable
