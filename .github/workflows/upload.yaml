@@ -20,7 +20,7 @@ jobs:
           node-version: 24
       - uses: calcit-lang/setup-calcit@v1.5.2
         with:
-          version: "0.53.0"
+          deps-file: deps.cirru
           tools: calcit,caps
           caps-version: "0.1.2"
       - name: Install dependencies
