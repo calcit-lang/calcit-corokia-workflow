@@ -30,7 +30,7 @@
                 {} $ :style $ merge ui/expand
                   {} $ :overflow :auto
                 map-indexed demos $ fn (idx demo)
-                  hint-fn $ Fn Number (Map Tag String) (-> respo.schema/ChildPair)
+                  fn-type $ Fn Number (Map Tag String) (-> respo.schema/ChildPair)
                   respo.core/keyed-component idx $ comp-demo demo
           :examples $ []
           :schema $ quote $ Fn (-> respo.schema/Component)
