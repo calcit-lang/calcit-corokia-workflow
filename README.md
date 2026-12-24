@@ -1,6 +1,6 @@
 # Corokia Workflow
 
-[在 Calcit Viewer 中浏览源码](https://repo.calcit-lang.org/calcit-viewer/?repo=calcit-lang/calcit-corokia-workflow)（基于本模板创建新仓库后，请将链接中的 `?repo=<owner>/<repo>` 更新为你自己的仓库路径）
+<a href="https://repo.calcit-lang.org/calcit-viewer/?repo=calcit-lang/calcit-corokia-workflow" target="_blank" rel="noopener noreferrer">在 Calcit Viewer 中浏览源码</a>（基于本模板创建新仓库后，请将链接中的 `?repo=<owner>/<repo>` 更新为你自己的仓库路径）
 
 展示原 Corokia 示例源码的 Respo 页面。原运行时解释器已经退役，页面保留示例入口。
 
